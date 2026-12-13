@@ -1,0 +1,12 @@
+gradio
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-google-genai
+pypdf
+python-pptx
+python-docx
+faiss-cpu
+sentence-transformers
+fpdf2
